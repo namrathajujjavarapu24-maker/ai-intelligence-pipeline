@@ -1,0 +1,8 @@
+aiohttp
+feedparser
+pandas
+requests
+python-dateutil
+google-genai
+groq
+openai
